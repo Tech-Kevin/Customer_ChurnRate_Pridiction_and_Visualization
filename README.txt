@@ -138,10 +138,10 @@ Feel free to contribute to this project by:
 This project is open source and available under the MIT License.
 
 ## 👨‍💻 Author
-
+    
 Customer Churn Prediction Analysis Project
 
 ---
-*Last Updated: [Current Date]*
+*Last Updated: 13/02/2026*
 *Dataset: Customer Churn Prediction Dataset*
 *Model: Logistic Regression with Feature Engineering* 
